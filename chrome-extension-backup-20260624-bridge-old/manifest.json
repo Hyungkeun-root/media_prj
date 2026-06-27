@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "MediaPortal Bridge",
+  "version": "0.1.0",
+  "description": "Fetches MediaPortal movie pages through the local Chrome browser.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": [
+    "http://127.0.0.1:9110/*",
+    "http://localhost:9110/*",
+    "https://tvwiki28.net/*",
+    "https://tvwiki29.net/*",
+    "https://tvwiki30.net/*",
+    "https://tvwiki31.net/*",
+    "https://tvwiki32.net/*",
+    "https://tvwiki.life/*",
+    "https://tvwiki.xyz/*",
+    "https://tvwiki.fun/*",
+    "http://tvwiki28.net/*",
+    "http://tvwiki29.net/*",
+    "http://tvwiki30.net/*",
+    "http://tvwiki31.net/*",
+    "http://tvwiki32.net/*",
+    "http://tvwiki.life/*",
+    "http://tvwiki.xyz/*",
+    "https://toki25.com/*",
+    "https://sbxh9.com/*",
+    "https://sbxh8.com/*",
+    "https://newtoki1.org/*",
+    "http://toki25.com/*",
+    "http://sbxh9.com/*",
+    "http://sbxh8.com/*",
+    "http://newtoki1.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://127.0.0.1:9110/*",
+        "http://localhost:9110/*"
+      ],
+      "js": ["content-bridge.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

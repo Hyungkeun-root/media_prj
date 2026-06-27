@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>실시간 방송 시청 | Free Web TV Player</title>
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Hls.js for in-browser m3u8 HLS playback -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Back Button & Actions -->
+        <div class="back-btn-wrapper">
+            <a href="index.html" class="back-btn" id="backBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                채널 목록으로 돌아가기
+            </a>
+            <div class="action-btn-group">
+                <button id="fullscreenBtn" class="back-btn" style="cursor: pointer;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path></svg>
+                    전체화면
+                </button>
+            </div>
+        </div>
+
+        <!-- Player Page Layout -->
+        <main class="player-layout">
+            <!-- Left Side: Main Player and Channel Info -->
+            <section class="player-main" aria-label="방송 재생 화면">
+                <!-- Video Screen Frame -->
+                <div class="theater-frame" id="theaterFrame" tabindex="0">
+                    <!-- Dynamic rendering: iframe for YouTube Live or Fallback Screen -->
+                </div>
+
+                <!-- Channel Metadata Box -->
+                <div class="panel" style="width: 100%;">
+                    <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+                        <div class="channel-logo" id="playerLogo" style="width: 64px; height: 64px;">
+                            <!-- Dynamic SVG logo -->
+                        </div>
+                        <div>
+                            <h1 id="playerChannelName" style="font-size: 1.8rem; font-weight: 800; color: #fff;">채널명</h1>
+                            <span class="channel-badge" id="playerBadge" style="margin-top: 4px; display: inline-block;">카테고리</span>
+                        </div>
+                    </div>
+                    <p id="playerDescription" style="color: var(--text-secondary); line-height: 1.6; font-size: 1rem;">
+                        채널 설명이 로드되는 중입니다...
+                    </p>
+                </div>
+            </section>
+
+            <!-- Right Side: Sidebar listing other channels -->
+            <aside class="player-sidebar" aria-label="다른 채널 탐색">
+                <!-- Favorites Section -->
+                <section class="sidebar-section" id="favoritesSection" aria-label="즐겨찾기 채널">
+                    <div class="sidebar-title">즐겨찾기 채널시청하기</div>
+                    <div id="favoritesList" class="sidebar-list">
+                        <!-- Dynamic rendering of bookmarked channel list items -->
+                    </div>
+                </section>
+
+                <!-- Other Channels Section -->
+                <section class="sidebar-section" id="othersSection" aria-label="다른 채널">
+                    <div class="sidebar-title">다른 채널 시청하기</div>
+                    <div id="othersList" class="sidebar-list">
+                        <!-- Dynamic rendering of other channel list items -->
+                    </div>
+                </section>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Shared database script -->
+    <script src="app.js"></script>
+    
+    <!-- Player controller script -->
+    <script src="player.js"></script>
+    <script src="tv-navigation.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+{
+    "kbs1": {
+        "naverId": "815175",
+        "naverName": "KBS1",
+        "portalName": "KBS 1TV"
+    },
+    "kbs2": {
+        "naverId": "815178",
+        "naverName": "KBS2",
+        "portalName": "KBS 2TV"
+    },
+    "mbc": {
+        "naverId": "815183",
+        "naverName": "MBC",
+        "portalName": "MBC"
+    },
+    "sbs": {
+        "naverId": "815186",
+        "naverName": "SBS",
+        "portalName": "SBS"
+    },
+    "ebs1": {
+        "naverId": "815188",
+        "naverName": "EBS1",
+        "portalName": "EBS 1TV"
+    },
+    "ebs2": {
+        "naverId": "2438227",
+        "naverName": "EBS2",
+        "portalName": "EBS 2TV"
+    },
+    "obs": {
+        "naverId": "814599",
+        "naverName": "OBS 경인TV",
+        "portalName": "OBS 경인TV"
+    },
+    "tjb": {
+        "naverId": "814671",
+        "naverName": "TJB",
+        "portalName": "TJB 대전방송 (SBS)"
+    },
+    "knn": {
+        "naverId": "815186",
+        "naverName": "SBS",
+        "portalName": "KNN 부산방송 (SBS)"
+    },
+    "jtbc": {
+        "naverId": "815583",
+        "naverName": "JTBC",
+        "portalName": "JTBC"
+    },
+    "jtbc2": {
+        "naverId": "815237",
+        "naverName": "JTBC2",
+        "portalName": "JTBC2"
+    },
+    "jtbc4": {
+        "naverId": "8172689",
+        "naverName": "JTBC4",
+        "portalName": "JTBC4"
+    },
+    "mbn": {
+        "naverId": "815581",
+        "naverName": "MBN",
+        "portalName": "MBN"
+    },
+    "channela": {
+        "naverId": "815578",
+        "naverName": "채널A",
+        "portalName": "채널A"
+    },
+    "tvchosun": {
+        "naverId": "815579",
+        "naverName": "TV조선",
+        "portalName": "TV조선"
+    },
+    "ytn": {
+        "naverId": "815283",
+        "naverName": "YTN",
+        "portalName": "YTN 뉴스"
+    },
+    "yonhap": {
+        "naverId": "815518",
+        "naverName": "연합뉴스TV",
+        "portalName": "연합뉴스TV"
+    },
+    "kbs_news24": {
+        "naverId": "815175",
+        "naverName": "KBS1",
+        "portalName": "KBS 24시 뉴스"
+    },
+    "hankyung": {
+        "naverId": "815290",
+        "naverName": "한국경제TV",
+        "portalName": "한국경제TV"
+    },
+    "mtn": {
+        "naverId": "815278",
+        "naverName": "MTN",
+        "portalName": "MTN 머니투데이"
+    },
+    "maekyung": {
+        "naverId": "5663690",
+        "naverName": "매일경제TV",
+        "portalName": "매일경제TV"
+    },
+    "mbc_every1": {
+        "naverId": "815233",
+        "naverName": "MBC every1",
+        "portalName": "MBC every1"
+    },
+    "mbc_drama": {
+        "naverId": "815183",
+        "naverName": "MBC",
+        "portalName": "MBC DRAMA"
+    },
+    "mbc_on": {
+        "naverId": "815561",
+        "naverName": "MBC ON",
+        "portalName": "MBC ON"
+    },
+    "mbc_net": {
+        "naverId": "815341",
+        "naverName": "MBCNET",
+        "portalName": "MBC NET"
+    },
+    "sbs_plus": {
+        "naverId": "814774",
+        "naverName": "SBS Plus",
+        "portalName": "SBS Plus"
+    },
+    "sbs_fune": {
+        "naverId": "815227",
+        "naverName": "SBS funE",
+        "portalName": "SBS funE"
+    },
+    "kbs_drama": {
+        "naverId": "814763",
+        "naverName": "KBS Drama",
+        "portalName": "KBS DRAMA"
+    },
+    "kbs_joy": {
+        "naverId": "815231",
+        "naverName": "KBS Joy",
+        "portalName": "KBS JOY"
+    },
+    "kbs_life": {
+        "naverId": "815340",
+        "naverName": "KBS LIFE",
+        "portalName": "KBS LIFE"
+    },
+    "kbs_w": {
+        "naverId": "815557",
+        "naverName": "KBS Story",
+        "portalName": "KBS STORY (W)"
+    },
+    "sbs_sports": {
+        "naverId": "814863",
+        "naverName": "SBS Sports",
+        "portalName": "SBS Sports"
+    },
+    "sbs_golf": {
+        "naverId": "814879",
+        "naverName": "SBS Golf",
+        "portalName": "SBS Golf"
+    },
+    "sbs_golf2": {
+        "naverId": "815006",
+        "naverName": "SBS Golf2",
+        "portalName": "SBS Golf 2"
+    },
+    "spotv": {
+        "naverId": "2876067",
+        "naverName": "SPOTV",
+        "portalName": "SPOTV"
+    },
+    "spotv2": {
+        "naverId": "5286701",
+        "naverName": "SPOTV2",
+        "portalName": "SPOTV 2"
+    },
+    "spotv_plus": {
+        "naverId": "2876067",
+        "naverName": "SPOTV",
+        "portalName": "SPOTV+ Golf"
+    },
+    "kbaduk": {
+        "naverId": "815271",
+        "naverName": "K바둑",
+        "portalName": "K바둑"
+    },
+    "billiards_tv": {
+        "naverId": "814868",
+        "naverName": "빌리어즈 TV",
+        "portalName": "빌리어즈 TV"
+    },
+    "ebs_kids": {
+        "naverId": "815547",
+        "naverName": "EBS KIDS",
+        "portalName": "EBS KIDS"
+    },
+    "kbs_kids": {
+        "naverId": "815543",
+        "naverName": "KBS KIDS",
+        "portalName": "KBS KIDS"
+    },
+    "daekyo_kids": {
+        "naverId": "815321",
+        "naverName": "대교어린이TV",
+        "portalName": "대교 어린이TV"
+    },
+    "bravo_kids": {
+        "naverId": "815020",
+        "naverName": "브라보키즈",
+        "portalName": "브라보 키즈"
+    },
+    "animax": {
+        "naverId": "815323",
+        "naverName": "애니맥스",
+        "portalName": "애니맥스"
+    },
+    "aniplus": {
+        "naverId": "815014",
+        "naverName": "애니플러스",
+        "portalName": "애니플러스"
+    },
+    "sbs_m": {
+        "naverId": "815186",
+        "naverName": "SBS",
+        "portalName": "SBS M"
+    },
+    "tbs_fm": {
+        "naverId": "815468",
+        "naverName": "TBS FM 95.1",
+        "portalName": "TBS fm 95.1MHz"
+    }
+}
